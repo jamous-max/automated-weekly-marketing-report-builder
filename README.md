@@ -186,6 +186,6 @@ output/
 
 ## Copyright and usage
 
-Copyright © 2026 jamous-max. All rights reserved. See [LICENSE](LICENSE).
+Copyright (c) 2026 Ola Jamous (GitHub: @jamous-max). All rights reserved. See [LICENSE](LICENSE).
 
 _Last updated: December 2026_
